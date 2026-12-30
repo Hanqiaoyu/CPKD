@@ -1,4 +1,4 @@
-# ShaSpec / CPKD — Cross-modal Privileged Knowledge Distillation for 3D Medical Image Classification
+# CPKD — Cross-modal Privileged Knowledge Distillation for 3D Medical Image Classification
 
 Official implementation of our CT-based pancreatic lesion classification framework.
 CT is the **student** network that solves the main classification task; four frozen
