@@ -59,7 +59,7 @@ organized as:
 ```
 data/
 ├── data_settings/
-│   └── CLS_202503/
+│   └── CLS_data/
 │       └── CT-T1-T2/
 │           ├── benign_maligant/     # {train,val,external_test*_ids_labels.xlsx}
 │           └── patho_type/          # {train,val,test_ids_labels.xlsx}
