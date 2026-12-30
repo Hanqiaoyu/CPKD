@@ -1,0 +1,17 @@
+# Data & outputs (never commit)
+data/
+outputs/
+snapshots/
+
+# Pretrained checkpoints are distributed separately (see pretrained/README.md)
+pretrained/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
