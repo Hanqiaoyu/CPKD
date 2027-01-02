@@ -17,8 +17,6 @@ By incorporating clinical priors into both privileged knowledge acquisition and 
 ├── train_CPKD.py              # training entry point (script)
 ├── DualNet_pretrain_v5.py     # Privileged Distill Model  
 ├── DualNet_pretrain_v2.py     # Dynamic distillation losses
-├── DualNet_SS_missing.py      #  ResNet3D   encoder
-├── Res50.py, dsn.py           # building blocks used by DualNet_SS_missing
 ├── SL_CT_MR_data_pan_v1.py    # h5 loading, modality path lookup
 ├── data_aug.py                # augmentation transforms
 ├── models/                    # encoder zoo  
